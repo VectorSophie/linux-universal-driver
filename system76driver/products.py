@@ -1663,6 +1663,8 @@ PRODUCTS = {
         'drivers': [
             actions.facetimehd_webcam,
             actions.mbpfan,
+            actions.disable_lid0_wakeup,
+
         ],	      
     },
 
